@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange) ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626) ![Tests](https://github.com/Nikhil-creat/ai-ml-internship-week2/actions/workflows/ci.yml/badge.svg)
 
-**AI/ML Internship, Next Gen Software Hub | Task 2 (Week 2)** | Intern: Nikhil Chary Sriramoju
+**AI/ML Internship, Next Gen Software Hub** - Task 2 (Week 2) - Intern: Nikhil Chary Sriramoju
 
 A telecom company is losing customers. This project takes a raw, dirty customer dataset through a complete cleaning and EDA pipeline, then goes further with machine learning: anomaly detection, customer segmentation, explainable AI, a data-quality scorecard, an interactive dashboard and an AI insight generator.
 
